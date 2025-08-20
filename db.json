@@ -1,0 +1,331 @@
+{
+  "menusm": [
+    {
+      "name": "Mother's Day Gifts",
+      "id": "1",
+      "link": "#"
+    },
+    {
+      "name": "New In ",
+      "id": "2",
+      "link": "#",
+
+      "class": "fas fa-chevron-right"
+    },
+    {
+      "name": "Handbags",
+      "id": "3",
+      "link": "#",
+
+      "class": "fas fa-chevron-right"
+    },
+    {
+      "name": "Women",
+      "id": "4",
+      "link": "#",
+
+      "class": "fas fa-chevron-right"
+    },
+    {
+      "name": "Men",
+      "id": "5",
+      "link": "#",
+
+      "class": "fas fa-chevron-right"
+    },
+    {
+      "name": "Children",
+      "id": "6",
+      "link": "#",
+
+      "class": "fas fa-chevron-right"
+    },
+    {
+      "name": "Travel",
+      "id": "7",
+      "link": "#",
+      "class": "fas fa-chevron-right"
+    },
+    {
+      "name": "Jewlery & Watches",
+      "id": "8",
+      "link": "#",
+      "class": "fas fa-chevron-right"
+    },
+    {
+      "name": "Gucci services",
+      "id": "9",
+      "link": "#",
+
+      "class": "fas fa-chevron-right"
+    },
+    {
+      "name": "World of Gucci",
+      "id": "10",
+      "link": "#",
+
+      "class": "fas fa-chevron-right"
+    },
+    {
+      "name": "Sign In",
+      "id": "11",
+      "link": "#"
+    },
+    {
+      "name": "My Orders",
+      "id": "12",
+      "link": "#"
+    },
+    {
+      "name": "Contact Us",
+      "id": "13",
+      "link": "#"
+    }
+  ],
+  "img1": [
+    {
+      "alt": "Gucci",
+      "id": "1",
+      "link": "#",
+      "span": "Women's Summer Handbags",
+      "src": "./img/bag3.jpg"
+    },
+    {
+      "alt": "Gucci ",
+      "id": "2",
+      "link": "#",
+      "span": "Women's Summer Shoes",
+      "src": "./img/sandals.jpg"
+    },
+    {
+      "alt": "Gucci",
+      "id": "3",
+      "link": "#",
+      "span": "Men's Summer Shoes",
+      "src": "./img/shoessm.jpg"
+    },
+    {
+      "alt": "Gucci",
+      "id": "4",
+      "link": "#",
+      "span": "Men's Bags",
+      "src": "./img/bagsm.jpg"
+    }
+  ],
+  "footer": [
+    {
+      "span": "MAY WE HELP YOU?",
+      "class": "fas fa-chevron-down",
+
+      "id": "1",
+      "a1": "Contact Us",
+      "a2": "My Order",
+      "a3": "FAQs",
+      "a4": "Email Unsubscribe",
+      "a5": "Sitemap"
+    },
+    {
+      "span": "THE COMPANY",
+      "class": "fas fa-chevron-down",
+      "id": "2",
+      "a1": "About Gucci",
+      "a2": "Gucci Equilibrium",
+      "a3": "Code of Ethics",
+      "a4": "Careers",
+      "a5": "Legal",
+      "a6": "Privacy & Cookie Policy",
+      "a7": "Cookie Settings",
+      "a8": "Corporate Information"
+    },
+    {
+      "span": "Gucci Services",
+      "class": "fas fa-chevron-down",
+      "id": "3",
+      "a1": "Discover Our Services",
+      "a2": "Book an Appointment",
+      "a3": "Collect In Store"
+    }
+  ],
+  "smenu1": [
+    {
+      "name": "Gucci Lido",
+      "href": "#"
+    },
+    {
+      "name": "Women",
+      "href": "#"
+    },
+    {
+      "name": "Men",
+      "href": "#"
+    },
+    {
+      "name": "Summer Handbags",
+      "href": "#"
+    },
+    {
+      "name": "Summer Shoes",
+      "href": "#"
+    },
+    {
+      "name": "Denim Selection",
+      "href": "#"
+    },
+    {
+      "name": "The art of Silk",
+      "href": "#"
+    }
+  ],
+  "smenu2": [
+    {
+      "name": "Shop by Collection",
+      "href": "#"
+    },
+    {
+      "name": "View All Handbags",
+      "href": "#"
+    },
+    {
+      "name": "Summer Handbags",
+      "href": "#"
+    },
+    {
+      "name": "Mini Bags",
+      "href": "#"
+    },
+    {
+      "name": "Shoulder Bags",
+      "href": "#"
+    },
+    {
+      "name": "Tote Bags",
+      "href": "#"
+    },
+    {
+      "name": "Precious Bags",
+      "href": "#"
+    }
+  ],
+  "smenu3": [
+    {
+      "name": "Gifts",
+      "href": "#"
+    },
+    {
+      "name": "New In Women",
+      "href": "#"
+    },
+    {
+      "name": "Handbags",
+      "href": "#"
+    },
+    {
+      "name": "Ready-To-Wear",
+      "href": "#"
+    },
+    {
+      "name": "Shoes",
+      "href": "#"
+    },
+    {
+      "name": "Small Leather Goods",
+      "href": "#"
+    },
+    {
+      "name": "Travel",
+      "href": "#"
+    }
+  ],
+  "smenu4": [
+    {
+      "name": "Gifts",
+      "href": "#"
+    },
+    {
+      "name": "New In Men",
+      "href": "#"
+    },
+    {
+      "name": "Handbags",
+      "href": "#"
+    },
+    {
+      "name": "Ready-To-Wear",
+      "href": "#"
+    },
+    {
+      "name": "Shoes",
+      "href": "#"
+    },
+    {
+      "name": "Small Leather Goods",
+      "href": "#"
+    },
+    {
+      "name": "Travel",
+      "href": "#"
+    }
+  ]
+  ,
+  "smenu5": [
+    {
+      "name": "Baby",
+      "href": "#"
+    },
+    {
+      "name": "Girls",
+      "href": "#"
+    },
+    {
+      "name": "Boys",
+      "href": "#"
+    },
+    {
+      "name": "Gifts",
+      "href": "#"
+    }
+  ]
+  ,
+  "smenu6": [
+    {
+      "name": "Travel for Women",
+      "href": "#"
+    },
+    {
+      "name": "Travel for Men",
+      "href": "#"
+    }]
+    ,
+    "smenu7": [
+      {
+        "name": "Jewlery Categories",
+        "href": "#"
+      },
+      {
+        "name": "Gold Jewelry",
+        "href": "#"
+      },
+      {
+        "name": "Gold Jewelry",
+        "href": "#"
+      },
+      {
+        "name": "Fashion Jewelry",
+        "href": "#"
+      },
+      {
+        "name": "Watches",
+        "href": "#"
+      },
+      {
+        "name": "Collections",
+        "href": "#"
+      },
+      {
+        "name": "Gucci High Jewerly",
+        "href": "#"
+      }
+    ]
+
+ 
+}
