@@ -16,8 +16,8 @@
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 .blur{
-  background: rgba(255, 255, 255, 0.3); /* رنگ نیمه شفاف */
-  backdrop-filter: blur(10px);           /* میزان بلر */
+  background: rgba(255, 255, 255, 0.3); 
+  backdrop-filter: blur(10px);         
   -webkit-backdrop-filter: blur(10px);
 }
 
@@ -272,6 +272,17 @@ li.menulg:nth-of-type(13) > a {
     display: none;
   }
 }
+@media (max-width: 334px) {
+  .icn {
+    display: none !important;
+  }
+}
+@media (min-width: 335px) {
+  .icn {
+    display: inline-block !important;
+  }
+}
+
 .footerlg {
   display: none !important;
 }
