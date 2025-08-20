@@ -292,23 +292,16 @@ $(".threelines1").on("click", function () {
   $(".menusm").addClass("menusmm");
 });
 
-
-
 $(document).ready(function () {
   $(".threelines2").on("click", function () {
-    
     $(".backdrop").fadeIn();
   });
 
   $(".circle2").on("click", function () {
-    console.log("❌ circle1 کلیک شد"); 
+    console.log("❌ circle1 کلیک شد");
     $(".backdrop").fadeOut();
   });
 });
-
-
-
-
 
 $(".circle1").on("click", function () {
   $(".menusm").removeClass("menusmm");
@@ -344,7 +337,6 @@ $(".circle2").on("click", function () {
   $(".smenu5").addClass("smenunactive");
   $(".smenu6").addClass("smenunactive");
   $(".smenu7").addClass("smenunactive");
- 
 });
 
 //important
@@ -466,10 +458,10 @@ $(".img2>a:nth-of-type(2)").on({
 
 let ofseth1 = $("h1").offset().top - 500;
 let ofseth2 = $("h2").offset().top - 5;
-let ofsetspan = $(".span2").offset().top + 230;
-let ofsetp = $(".p2").offset().top + 230;
+let ofsetspan = $(".span2").offset().top - 250;
+let ofsetp = $(".p2").offset().top - 200;
 let ofseta2 = $(".img2 > a:nth-of-type(2)").offset().top - 100;
-let ofseth4 = $("h4").offset().top + 150;
+let ofseth4 = $("h4").offset().top - 200;
 
 $(window).on("scroll", function () {
   let st = $(this).scrollTop();

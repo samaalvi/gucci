@@ -265,8 +265,7 @@
       "name": "Travel",
       "href": "#"
     }
-  ]
-  ,
+  ],
   "smenu5": [
     {
       "name": "Baby",
@@ -284,8 +283,7 @@
       "name": "Gifts",
       "href": "#"
     }
-  ]
-  ,
+  ],
   "smenu6": [
     {
       "name": "Travel for Women",
@@ -294,38 +292,36 @@
     {
       "name": "Travel for Men",
       "href": "#"
-    }]
-    ,
-    "smenu7": [
-      {
-        "name": "Jewlery Categories",
-        "href": "#"
-      },
-      {
-        "name": "Gold Jewelry",
-        "href": "#"
-      },
-      {
-        "name": "Gold Jewelry",
-        "href": "#"
-      },
-      {
-        "name": "Fashion Jewelry",
-        "href": "#"
-      },
-      {
-        "name": "Watches",
-        "href": "#"
-      },
-      {
-        "name": "Collections",
-        "href": "#"
-      },
-      {
-        "name": "Gucci High Jewerly",
-        "href": "#"
-      }
-    ]
-
- 
+    }
+  ],
+  "smenu7": [
+    {
+      "name": "Jewlery Categories",
+      "href": "#"
+    },
+    {
+      "name": "Gold Jewelry",
+      "href": "#"
+    },
+    {
+      "name": "Gold Jewelry",
+      "href": "#"
+    },
+    {
+      "name": "Fashion Jewelry",
+      "href": "#"
+    },
+    {
+      "name": "Watches",
+      "href": "#"
+    },
+    {
+      "name": "Collections",
+      "href": "#"
+    },
+    {
+      "name": "Gucci High Jewerly",
+      "href": "#"
+    }
+  ]
 }
